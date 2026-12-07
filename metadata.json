@@ -1,0 +1,8 @@
+{
+  "name": "SMART ATTENDANCE – SCHOOL MANAGEMENT SYSTEM",
+  "description": "Smart School Attendance management system for Commerce and Science streams with subject-wise attendance tracking, calendar history, role-based administration, and high-resolution PNG register export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
